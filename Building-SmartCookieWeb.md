@@ -1,0 +1,1 @@
+SmartCookieWeb can be built in Android Studio using the "Build > Generate Signed Bundle/APK" option.

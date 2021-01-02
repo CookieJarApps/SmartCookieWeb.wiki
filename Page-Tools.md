@@ -1,0 +1,1 @@
+The Page Tools menu lets you access website-specific features. By opening the bookmark drawer and pressing the list icon, you can access the option to view a web page's source code, to run JavaScript code on a site, to disable ad block temporarily and more.
